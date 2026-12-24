@@ -1,0 +1,86 @@
+Duplicates removed: 150
+Missing values filled: 200
+
+== kpis ==
+    revenue     profit  orders  avg_order_value  margin_pct
+105572241.0 20075953.0   10790           9784.0       19.02
+
+== yearly_sales ==
+year    revenue     profit
+2024 49725947.0  9439896.0
+2025 55846294.0 10636057.0
+
+== category_performance ==
+   category    revenue    profit  margin_pct
+Electronics 56649712.0 6341010.0       11.19
+       Home 24604854.0 5981449.0       24.31
+     Sports 11346950.0 2942939.0       25.94
+    Fashion  7283957.0 2534320.0       34.79
+     Beauty  5686767.0 2276234.0       40.03
+
+== discount_impact ==
+ discount  orders     profit  margin_pct
+     0.00    4293 11600021.0       25.16
+     0.05    2137  4606493.0       21.18
+     0.10    2202  3562668.0       17.38
+     0.20    1273   686577.0        6.31
+     0.30     885  -379806.0       -5.99
+
+== region_performance ==
+region    revenue    profit
+ South 27034314.0 5099435.0
+ North 26839145.0 4994479.0
+  West 25908539.0 4947620.0
+  East 25790244.0 5034418.0
+
+== top_10_products ==
+       product_name   revenue  sales_rank
+Electronics Item 18 5749304.0           1
+Electronics Item 03 5439127.0           2
+Electronics Item 05 4917367.0           3
+Electronics Item 01 4710000.0           4
+Electronics Item 09 4548376.0           5
+Electronics Item 08 4174871.0           6
+Electronics Item 04 3554376.0           7
+Electronics Item 13 3153678.0           8
+Electronics Item 06 3008114.0           9
+Electronics Item 11 2497463.0          10
+
+== repeat_customers ==
+ customers  repeat_customers  repeat_pct
+      2467              2318       93.96
+
+== monthly_growth ==
+  month   revenue  mom_growth_pct  running_total
+2024-01 3788082.0             NaN      3788082.0
+2024-02 3681419.0           -2.82      7469501.0
+2024-03 3145417.0          -14.56     10614919.0
+2024-04 3234944.0            2.85     13849863.0
+2024-05 3601596.0           11.33     17451459.0
+2024-06 3750602.0            4.14     21202061.0
+2024-07 4040756.0            7.74     25242817.0
+2024-08 4274272.0            5.78     29517089.0
+2024-09 3920806.0           -8.27     33437895.0
+2024-10 5664559.0           44.47     39102454.0
+2024-11 6767573.0           19.47     45870027.0
+2024-12 3855920.0          -43.02     49725947.0
+2025-01 3915417.0            1.54     53641364.0
+2025-02 4147370.0            5.92     57788733.0
+2025-03 4352423.0            4.94     62141157.0
+2025-04 4692435.0            7.81     66833591.0
+2025-05 4353442.0           -7.22     71187033.0
+2025-06 3715523.0          -14.65     74902557.0
+2025-07 4096906.0           10.26     78999463.0
+2025-08 3935310.0           -3.94     82934773.0
+2025-09 4499423.0           14.33     87434196.0
+2025-10 7286897.0           61.95     94721093.0
+2025-11 6779820.0           -6.96    101500913.0
+2025-12 4071327.0          -39.95    105572241.0
+
+== return_rate_by_category ==
+   category  total_orders  returned_orders  return_rate_pct
+    Fashion          2437              158             6.48
+Electronics          2377              151             6.35
+     Beauty          2460              150             6.10
+       Home          2394              144             6.02
+     Sports          2332              133             5.70

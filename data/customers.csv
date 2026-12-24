@@ -1,0 +1,2501 @@
+customer_id,city,region,segment
+1,Hyderabad,South,Consumer
+2,Kolkata,East,Consumer
+3,Pune,West,Consumer
+4,Jaipur,North,Corporate
+5,Jaipur,North,Consumer
+6,Kolkata,East,Home Office
+7,Hyderabad,South,Corporate
+8,Pune,West,Corporate
+9,Bengaluru,South,Consumer
+10,Hyderabad,South,Home Office
+11,Mumbai,West,Consumer
+12,Patna,East,Consumer
+13,Pune,West,Consumer
+14,Kolkata,East,Home Office
+15,Pune,West,Consumer
+16,Kolkata,East,Corporate
+17,Mumbai,West,Consumer
+18,Bengaluru,South,Home Office
+19,Kolkata,East,Consumer
+20,Jaipur,North,Consumer
+21,Mumbai,West,Home Office
+22,Delhi,North,Consumer
+23,Bengaluru,South,Consumer
+24,Patna,East,Consumer
+25,Kolkata,East,Consumer
+26,Pune,West,Consumer
+27,Jaipur,North,Consumer
+28,Kolkata,East,Consumer
+29,Mumbai,West,Home Office
+30,Jaipur,North,Consumer
+31,Jaipur,North,Consumer
+32,Bengaluru,South,Consumer
+33,Hyderabad,South,Consumer
+34,Mumbai,West,Corporate
+35,Patna,East,Home Office
+36,Hyderabad,South,Home Office
+37,Kolkata,East,Consumer
+38,Kolkata,East,Consumer
+39,Delhi,North,Consumer
+40,Pune,West,Consumer
+41,Bengaluru,South,Consumer
+42,Kolkata,East,Corporate
+43,Pune,West,Consumer
+44,Delhi,North,Consumer
+45,Hyderabad,South,Consumer
+46,Patna,East,Consumer
+47,Jaipur,North,Consumer
+48,Patna,East,Consumer
+49,Pune,West,Corporate
+50,Kolkata,East,Consumer
+51,Kolkata,East,Consumer
+52,Bengaluru,South,Consumer
+53,Delhi,North,Corporate
+54,Jaipur,North,Consumer
+55,Jaipur,North,Corporate
+56,Hyderabad,South,Home Office
+57,Mumbai,West,Consumer
+58,Bengaluru,South,Corporate
+59,Pune,West,Consumer
+60,Pune,West,Home Office
+61,Patna,East,Consumer
+62,Pune,West,Home Office
+63,Delhi,North,Consumer
+64,Patna,East,Consumer
+65,Jaipur,North,Consumer
+66,Delhi,North,Corporate
+67,Patna,East,Consumer
+68,Delhi,North,Consumer
+69,Hyderabad,South,Corporate
+70,Jaipur,North,Home Office
+71,Kolkata,East,Consumer
+72,Bengaluru,South,Consumer
+73,Jaipur,North,Consumer
+74,Bengaluru,South,Corporate
+75,Pune,West,Consumer
+76,Jaipur,North,Home Office
+77,Delhi,North,Consumer
+78,Bengaluru,South,Consumer
+79,Mumbai,West,Consumer
+80,Pune,West,Consumer
+81,Patna,East,Corporate
+82,Jaipur,North,Consumer
+83,Bengaluru,South,Consumer
+84,Kolkata,East,Home Office
+85,Pune,West,Home Office
+86,Pune,West,Home Office
+87,Hyderabad,South,Consumer
+88,Delhi,North,Consumer
+89,Kolkata,East,Home Office
+90,Kolkata,East,Consumer
+91,Jaipur,North,Consumer
+92,Kolkata,East,Corporate
+93,Kolkata,East,Consumer
+94,Jaipur,North,Consumer
+95,Patna,East,Home Office
+96,Delhi,North,Corporate
+97,Bengaluru,South,Consumer
+98,Pune,West,Consumer
+99,Pune,West,Consumer
+100,Bengaluru,South,Consumer
+101,Kolkata,East,Corporate
+102,Bengaluru,South,Corporate
+103,Kolkata,East,Consumer
+104,Hyderabad,South,Consumer
+105,Kolkata,East,Home Office
+106,Kolkata,East,Consumer
+107,Kolkata,East,Consumer
+108,Pune,West,Consumer
+109,Jaipur,North,Corporate
+110,Pune,West,Consumer
+111,Delhi,North,Corporate
+112,Kolkata,East,Consumer
+113,Mumbai,West,Corporate
+114,Jaipur,North,Consumer
+115,Mumbai,West,Consumer
+116,Mumbai,West,Consumer
+117,Hyderabad,South,Consumer
+118,Bengaluru,South,Consumer
+119,Bengaluru,South,Consumer
+120,Hyderabad,South,Consumer
+121,Jaipur,North,Consumer
+122,Pune,West,Home Office
+123,Pune,West,Consumer
+124,Jaipur,North,Corporate
+125,Kolkata,East,Home Office
+126,Mumbai,West,Consumer
+127,Hyderabad,South,Corporate
+128,Kolkata,East,Home Office
+129,Mumbai,West,Corporate
+130,Pune,West,Consumer
+131,Mumbai,West,Consumer
+132,Mumbai,West,Consumer
+133,Hyderabad,South,Consumer
+134,Mumbai,West,Home Office
+135,Kolkata,East,Home Office
+136,Delhi,North,Consumer
+137,Mumbai,West,Corporate
+138,Hyderabad,South,Consumer
+139,Delhi,North,Home Office
+140,Jaipur,North,Consumer
+141,Patna,East,Home Office
+142,Bengaluru,South,Corporate
+143,Delhi,North,Consumer
+144,Jaipur,North,Consumer
+145,Patna,East,Corporate
+146,Kolkata,East,Consumer
+147,Hyderabad,South,Consumer
+148,Bengaluru,South,Home Office
+149,Kolkata,East,Consumer
+150,Hyderabad,South,Consumer
+151,Kolkata,East,Consumer
+152,Delhi,North,Consumer
+153,Patna,East,Home Office
+154,Delhi,North,Consumer
+155,Jaipur,North,Consumer
+156,Pune,West,Consumer
+157,Bengaluru,South,Home Office
+158,Mumbai,West,Consumer
+159,Mumbai,West,Home Office
+160,Kolkata,East,Corporate
+161,Patna,East,Corporate
+162,Pune,West,Home Office
+163,Jaipur,North,Corporate
+164,Jaipur,North,Home Office
+165,Jaipur,North,Consumer
+166,Kolkata,East,Corporate
+167,Delhi,North,Consumer
+168,Bengaluru,South,Consumer
+169,Delhi,North,Home Office
+170,Hyderabad,South,Home Office
+171,Hyderabad,South,Corporate
+172,Hyderabad,South,Consumer
+173,Kolkata,East,Consumer
+174,Pune,West,Consumer
+175,Pune,West,Consumer
+176,Jaipur,North,Consumer
+177,Pune,West,Consumer
+178,Bengaluru,South,Consumer
+179,Patna,East,Corporate
+180,Mumbai,West,Consumer
+181,Patna,East,Home Office
+182,Bengaluru,South,Corporate
+183,Jaipur,North,Consumer
+184,Pune,West,Consumer
+185,Jaipur,North,Consumer
+186,Jaipur,North,Home Office
+187,Bengaluru,South,Consumer
+188,Jaipur,North,Consumer
+189,Bengaluru,South,Home Office
+190,Delhi,North,Home Office
+191,Pune,West,Consumer
+192,Pune,West,Consumer
+193,Mumbai,West,Consumer
+194,Delhi,North,Consumer
+195,Patna,East,Consumer
+196,Hyderabad,South,Consumer
+197,Delhi,North,Home Office
+198,Hyderabad,South,Consumer
+199,Delhi,North,Corporate
+200,Patna,East,Consumer
+201,Delhi,North,Corporate
+202,Patna,East,Corporate
+203,Jaipur,North,Home Office
+204,Pune,West,Home Office
+205,Jaipur,North,Consumer
+206,Delhi,North,Consumer
+207,Kolkata,East,Consumer
+208,Patna,East,Consumer
+209,Delhi,North,Home Office
+210,Kolkata,East,Consumer
+211,Delhi,North,Corporate
+212,Pune,West,Consumer
+213,Kolkata,East,Consumer
+214,Jaipur,North,Consumer
+215,Pune,West,Corporate
+216,Delhi,North,Corporate
+217,Hyderabad,South,Consumer
+218,Hyderabad,South,Consumer
+219,Jaipur,North,Corporate
+220,Patna,East,Consumer
+221,Bengaluru,South,Home Office
+222,Jaipur,North,Consumer
+223,Pune,West,Consumer
+224,Bengaluru,South,Consumer
+225,Pune,West,Consumer
+226,Delhi,North,Consumer
+227,Kolkata,East,Consumer
+228,Mumbai,West,Home Office
+229,Mumbai,West,Consumer
+230,Bengaluru,South,Consumer
+231,Jaipur,North,Consumer
+232,Kolkata,East,Consumer
+233,Hyderabad,South,Consumer
+234,Kolkata,East,Consumer
+235,Jaipur,North,Corporate
+236,Pune,West,Consumer
+237,Pune,West,Home Office
+238,Jaipur,North,Consumer
+239,Delhi,North,Home Office
+240,Pune,West,Consumer
+241,Bengaluru,South,Consumer
+242,Mumbai,West,Corporate
+243,Hyderabad,South,Corporate
+244,Pune,West,Corporate
+245,Pune,West,Consumer
+246,Hyderabad,South,Corporate
+247,Kolkata,East,Home Office
+248,Jaipur,North,Corporate
+249,Kolkata,East,Consumer
+250,Hyderabad,South,Corporate
+251,Bengaluru,South,Corporate
+252,Jaipur,North,Home Office
+253,Bengaluru,South,Consumer
+254,Delhi,North,Consumer
+255,Pune,West,Corporate
+256,Bengaluru,South,Consumer
+257,Pune,West,Corporate
+258,Hyderabad,South,Consumer
+259,Bengaluru,South,Consumer
+260,Mumbai,West,Corporate
+261,Kolkata,East,Consumer
+262,Bengaluru,South,Consumer
+263,Delhi,North,Corporate
+264,Patna,East,Corporate
+265,Patna,East,Home Office
+266,Mumbai,West,Consumer
+267,Jaipur,North,Consumer
+268,Delhi,North,Home Office
+269,Mumbai,West,Consumer
+270,Mumbai,West,Consumer
+271,Delhi,North,Consumer
+272,Hyderabad,South,Consumer
+273,Bengaluru,South,Home Office
+274,Patna,East,Corporate
+275,Jaipur,North,Corporate
+276,Jaipur,North,Consumer
+277,Jaipur,North,Consumer
+278,Kolkata,East,Consumer
+279,Hyderabad,South,Consumer
+280,Hyderabad,South,Consumer
+281,Delhi,North,Consumer
+282,Jaipur,North,Consumer
+283,Pune,West,Consumer
+284,Jaipur,North,Corporate
+285,Jaipur,North,Consumer
+286,Patna,East,Consumer
+287,Bengaluru,South,Corporate
+288,Mumbai,West,Corporate
+289,Mumbai,West,Corporate
+290,Jaipur,North,Consumer
+291,Kolkata,East,Corporate
+292,Delhi,North,Consumer
+293,Patna,East,Consumer
+294,Delhi,North,Consumer
+295,Mumbai,West,Consumer
+296,Mumbai,West,Consumer
+297,Kolkata,East,Consumer
+298,Jaipur,North,Corporate
+299,Delhi,North,Consumer
+300,Hyderabad,South,Consumer
+301,Delhi,North,Consumer
+302,Kolkata,East,Consumer
+303,Hyderabad,South,Consumer
+304,Patna,East,Consumer
+305,Mumbai,West,Consumer
+306,Bengaluru,South,Corporate
+307,Delhi,North,Home Office
+308,Mumbai,West,Consumer
+309,Delhi,North,Corporate
+310,Hyderabad,South,Home Office
+311,Pune,West,Home Office
+312,Pune,West,Corporate
+313,Hyderabad,South,Home Office
+314,Delhi,North,Home Office
+315,Bengaluru,South,Corporate
+316,Pune,West,Consumer
+317,Pune,West,Consumer
+318,Pune,West,Consumer
+319,Patna,East,Consumer
+320,Kolkata,East,Consumer
+321,Delhi,North,Consumer
+322,Hyderabad,South,Consumer
+323,Mumbai,West,Consumer
+324,Patna,East,Corporate
+325,Patna,East,Consumer
+326,Bengaluru,South,Consumer
+327,Bengaluru,South,Corporate
+328,Hyderabad,South,Corporate
+329,Bengaluru,South,Home Office
+330,Mumbai,West,Home Office
+331,Mumbai,West,Home Office
+332,Delhi,North,Consumer
+333,Delhi,North,Consumer
+334,Kolkata,East,Consumer
+335,Jaipur,North,Corporate
+336,Kolkata,East,Home Office
+337,Patna,East,Consumer
+338,Delhi,North,Consumer
+339,Bengaluru,South,Consumer
+340,Patna,East,Consumer
+341,Pune,West,Consumer
+342,Delhi,North,Consumer
+343,Mumbai,West,Home Office
+344,Mumbai,West,Consumer
+345,Patna,East,Corporate
+346,Delhi,North,Corporate
+347,Patna,East,Consumer
+348,Patna,East,Consumer
+349,Bengaluru,South,Corporate
+350,Bengaluru,South,Consumer
+351,Mumbai,West,Home Office
+352,Hyderabad,South,Consumer
+353,Delhi,North,Corporate
+354,Jaipur,North,Corporate
+355,Patna,East,Consumer
+356,Patna,East,Consumer
+357,Bengaluru,South,Home Office
+358,Patna,East,Consumer
+359,Hyderabad,South,Consumer
+360,Pune,West,Consumer
+361,Kolkata,East,Consumer
+362,Patna,East,Corporate
+363,Bengaluru,South,Corporate
+364,Patna,East,Consumer
+365,Hyderabad,South,Corporate
+366,Mumbai,West,Consumer
+367,Jaipur,North,Consumer
+368,Delhi,North,Consumer
+369,Hyderabad,South,Home Office
+370,Kolkata,East,Consumer
+371,Delhi,North,Consumer
+372,Pune,West,Consumer
+373,Jaipur,North,Corporate
+374,Delhi,North,Consumer
+375,Patna,East,Consumer
+376,Hyderabad,South,Corporate
+377,Pune,West,Consumer
+378,Pune,West,Consumer
+379,Jaipur,North,Consumer
+380,Delhi,North,Consumer
+381,Hyderabad,South,Consumer
+382,Patna,East,Home Office
+383,Patna,East,Corporate
+384,Bengaluru,South,Corporate
+385,Hyderabad,South,Home Office
+386,Hyderabad,South,Consumer
+387,Hyderabad,South,Consumer
+388,Kolkata,East,Home Office
+389,Patna,East,Consumer
+390,Bengaluru,South,Corporate
+391,Pune,West,Corporate
+392,Bengaluru,South,Consumer
+393,Delhi,North,Consumer
+394,Mumbai,West,Consumer
+395,Pune,West,Consumer
+396,Kolkata,East,Consumer
+397,Hyderabad,South,Consumer
+398,Bengaluru,South,Corporate
+399,Delhi,North,Home Office
+400,Delhi,North,Corporate
+401,Patna,East,Consumer
+402,Kolkata,East,Consumer
+403,Delhi,North,Consumer
+404,Patna,East,Consumer
+405,Jaipur,North,Home Office
+406,Mumbai,West,Consumer
+407,Jaipur,North,Consumer
+408,Bengaluru,South,Corporate
+409,Patna,East,Consumer
+410,Hyderabad,South,Consumer
+411,Bengaluru,South,Consumer
+412,Bengaluru,South,Corporate
+413,Delhi,North,Corporate
+414,Bengaluru,South,Consumer
+415,Hyderabad,South,Home Office
+416,Pune,West,Home Office
+417,Patna,East,Corporate
+418,Hyderabad,South,Consumer
+419,Delhi,North,Consumer
+420,Mumbai,West,Home Office
+421,Patna,East,Consumer
+422,Pune,West,Corporate
+423,Kolkata,East,Corporate
+424,Mumbai,West,Consumer
+425,Jaipur,North,Corporate
+426,Bengaluru,South,Home Office
+427,Kolkata,East,Corporate
+428,Kolkata,East,Consumer
+429,Hyderabad,South,Home Office
+430,Pune,West,Consumer
+431,Hyderabad,South,Corporate
+432,Pune,West,Corporate
+433,Kolkata,East,Corporate
+434,Bengaluru,South,Consumer
+435,Jaipur,North,Consumer
+436,Hyderabad,South,Consumer
+437,Mumbai,West,Consumer
+438,Patna,East,Consumer
+439,Hyderabad,South,Consumer
+440,Jaipur,North,Consumer
+441,Patna,East,Corporate
+442,Delhi,North,Home Office
+443,Bengaluru,South,Consumer
+444,Jaipur,North,Corporate
+445,Mumbai,West,Corporate
+446,Pune,West,Consumer
+447,Delhi,North,Consumer
+448,Patna,East,Corporate
+449,Mumbai,West,Home Office
+450,Delhi,North,Corporate
+451,Patna,East,Home Office
+452,Patna,East,Home Office
+453,Jaipur,North,Consumer
+454,Hyderabad,South,Corporate
+455,Mumbai,West,Consumer
+456,Mumbai,West,Home Office
+457,Bengaluru,South,Consumer
+458,Pune,West,Consumer
+459,Kolkata,East,Home Office
+460,Hyderabad,South,Consumer
+461,Pune,West,Corporate
+462,Bengaluru,South,Consumer
+463,Pune,West,Home Office
+464,Jaipur,North,Home Office
+465,Hyderabad,South,Consumer
+466,Patna,East,Corporate
+467,Bengaluru,South,Consumer
+468,Mumbai,West,Corporate
+469,Bengaluru,South,Corporate
+470,Patna,East,Corporate
+471,Pune,West,Consumer
+472,Kolkata,East,Consumer
+473,Jaipur,North,Corporate
+474,Jaipur,North,Consumer
+475,Pune,West,Consumer
+476,Kolkata,East,Consumer
+477,Kolkata,East,Consumer
+478,Hyderabad,South,Home Office
+479,Pune,West,Consumer
+480,Hyderabad,South,Consumer
+481,Delhi,North,Home Office
+482,Kolkata,East,Consumer
+483,Delhi,North,Corporate
+484,Kolkata,East,Consumer
+485,Jaipur,North,Home Office
+486,Bengaluru,South,Corporate
+487,Delhi,North,Home Office
+488,Mumbai,West,Consumer
+489,Kolkata,East,Consumer
+490,Mumbai,West,Corporate
+491,Patna,East,Consumer
+492,Kolkata,East,Consumer
+493,Kolkata,East,Consumer
+494,Mumbai,West,Home Office
+495,Delhi,North,Corporate
+496,Jaipur,North,Corporate
+497,Hyderabad,South,Corporate
+498,Delhi,North,Consumer
+499,Patna,East,Consumer
+500,Jaipur,North,Consumer
+501,Hyderabad,South,Corporate
+502,Pune,West,Consumer
+503,Patna,East,Home Office
+504,Kolkata,East,Corporate
+505,Delhi,North,Consumer
+506,Jaipur,North,Consumer
+507,Mumbai,West,Consumer
+508,Bengaluru,South,Home Office
+509,Delhi,North,Home Office
+510,Bengaluru,South,Home Office
+511,Patna,East,Consumer
+512,Pune,West,Consumer
+513,Kolkata,East,Consumer
+514,Kolkata,East,Consumer
+515,Patna,East,Consumer
+516,Hyderabad,South,Consumer
+517,Patna,East,Home Office
+518,Hyderabad,South,Consumer
+519,Jaipur,North,Consumer
+520,Mumbai,West,Corporate
+521,Delhi,North,Consumer
+522,Bengaluru,South,Corporate
+523,Bengaluru,South,Corporate
+524,Kolkata,East,Home Office
+525,Delhi,North,Corporate
+526,Delhi,North,Consumer
+527,Patna,East,Corporate
+528,Bengaluru,South,Consumer
+529,Patna,East,Consumer
+530,Patna,East,Consumer
+531,Mumbai,West,Consumer
+532,Bengaluru,South,Corporate
+533,Bengaluru,South,Consumer
+534,Delhi,North,Consumer
+535,Mumbai,West,Consumer
+536,Bengaluru,South,Corporate
+537,Jaipur,North,Consumer
+538,Hyderabad,South,Corporate
+539,Mumbai,West,Home Office
+540,Hyderabad,South,Consumer
+541,Pune,West,Corporate
+542,Hyderabad,South,Consumer
+543,Bengaluru,South,Consumer
+544,Bengaluru,South,Corporate
+545,Kolkata,East,Home Office
+546,Hyderabad,South,Consumer
+547,Jaipur,North,Consumer
+548,Mumbai,West,Consumer
+549,Mumbai,West,Consumer
+550,Pune,West,Corporate
+551,Kolkata,East,Corporate
+552,Jaipur,North,Corporate
+553,Kolkata,East,Consumer
+554,Delhi,North,Corporate
+555,Patna,East,Corporate
+556,Mumbai,West,Corporate
+557,Pune,West,Consumer
+558,Patna,East,Consumer
+559,Kolkata,East,Consumer
+560,Kolkata,East,Consumer
+561,Mumbai,West,Consumer
+562,Hyderabad,South,Consumer
+563,Jaipur,North,Corporate
+564,Bengaluru,South,Consumer
+565,Patna,East,Corporate
+566,Bengaluru,South,Consumer
+567,Bengaluru,South,Corporate
+568,Bengaluru,South,Consumer
+569,Pune,West,Consumer
+570,Mumbai,West,Corporate
+571,Patna,East,Home Office
+572,Jaipur,North,Consumer
+573,Delhi,North,Consumer
+574,Hyderabad,South,Corporate
+575,Hyderabad,South,Corporate
+576,Delhi,North,Consumer
+577,Patna,East,Consumer
+578,Mumbai,West,Consumer
+579,Patna,East,Home Office
+580,Hyderabad,South,Consumer
+581,Hyderabad,South,Consumer
+582,Kolkata,East,Home Office
+583,Hyderabad,South,Consumer
+584,Hyderabad,South,Consumer
+585,Jaipur,North,Consumer
+586,Patna,East,Consumer
+587,Pune,West,Consumer
+588,Hyderabad,South,Consumer
+589,Kolkata,East,Corporate
+590,Kolkata,East,Corporate
+591,Kolkata,East,Consumer
+592,Patna,East,Consumer
+593,Bengaluru,South,Consumer
+594,Patna,East,Home Office
+595,Delhi,North,Consumer
+596,Kolkata,East,Corporate
+597,Mumbai,West,Consumer
+598,Kolkata,East,Corporate
+599,Pune,West,Consumer
+600,Pune,West,Corporate
+601,Mumbai,West,Consumer
+602,Kolkata,East,Home Office
+603,Pune,West,Consumer
+604,Bengaluru,South,Corporate
+605,Kolkata,East,Corporate
+606,Mumbai,West,Home Office
+607,Delhi,North,Consumer
+608,Mumbai,West,Consumer
+609,Patna,East,Consumer
+610,Kolkata,East,Consumer
+611,Kolkata,East,Consumer
+612,Jaipur,North,Home Office
+613,Kolkata,East,Home Office
+614,Jaipur,North,Consumer
+615,Pune,West,Corporate
+616,Pune,West,Home Office
+617,Bengaluru,South,Home Office
+618,Delhi,North,Consumer
+619,Hyderabad,South,Consumer
+620,Bengaluru,South,Corporate
+621,Jaipur,North,Consumer
+622,Jaipur,North,Consumer
+623,Bengaluru,South,Home Office
+624,Jaipur,North,Home Office
+625,Mumbai,West,Home Office
+626,Bengaluru,South,Corporate
+627,Delhi,North,Consumer
+628,Delhi,North,Consumer
+629,Mumbai,West,Consumer
+630,Delhi,North,Consumer
+631,Pune,West,Consumer
+632,Delhi,North,Corporate
+633,Jaipur,North,Consumer
+634,Jaipur,North,Corporate
+635,Bengaluru,South,Consumer
+636,Pune,West,Consumer
+637,Bengaluru,South,Consumer
+638,Delhi,North,Consumer
+639,Kolkata,East,Home Office
+640,Patna,East,Consumer
+641,Pune,West,Consumer
+642,Patna,East,Corporate
+643,Kolkata,East,Consumer
+644,Jaipur,North,Consumer
+645,Kolkata,East,Consumer
+646,Delhi,North,Consumer
+647,Jaipur,North,Corporate
+648,Mumbai,West,Consumer
+649,Patna,East,Consumer
+650,Kolkata,East,Consumer
+651,Jaipur,North,Consumer
+652,Pune,West,Consumer
+653,Bengaluru,South,Corporate
+654,Kolkata,East,Consumer
+655,Mumbai,West,Corporate
+656,Mumbai,West,Consumer
+657,Kolkata,East,Consumer
+658,Pune,West,Consumer
+659,Hyderabad,South,Corporate
+660,Delhi,North,Home Office
+661,Bengaluru,South,Consumer
+662,Pune,West,Consumer
+663,Hyderabad,South,Home Office
+664,Bengaluru,South,Consumer
+665,Mumbai,West,Consumer
+666,Pune,West,Consumer
+667,Mumbai,West,Corporate
+668,Kolkata,East,Corporate
+669,Patna,East,Consumer
+670,Bengaluru,South,Home Office
+671,Patna,East,Consumer
+672,Mumbai,West,Consumer
+673,Pune,West,Consumer
+674,Hyderabad,South,Consumer
+675,Mumbai,West,Consumer
+676,Pune,West,Consumer
+677,Mumbai,West,Consumer
+678,Hyderabad,South,Corporate
+679,Mumbai,West,Consumer
+680,Patna,East,Consumer
+681,Pune,West,Corporate
+682,Bengaluru,South,Corporate
+683,Patna,East,Corporate
+684,Patna,East,Corporate
+685,Bengaluru,South,Corporate
+686,Kolkata,East,Consumer
+687,Jaipur,North,Consumer
+688,Mumbai,West,Corporate
+689,Jaipur,North,Consumer
+690,Kolkata,East,Consumer
+691,Patna,East,Consumer
+692,Kolkata,East,Consumer
+693,Patna,East,Consumer
+694,Patna,East,Consumer
+695,Hyderabad,South,Corporate
+696,Delhi,North,Home Office
+697,Pune,West,Consumer
+698,Mumbai,West,Home Office
+699,Hyderabad,South,Consumer
+700,Hyderabad,South,Home Office
+701,Mumbai,West,Home Office
+702,Mumbai,West,Consumer
+703,Bengaluru,South,Corporate
+704,Bengaluru,South,Home Office
+705,Bengaluru,South,Home Office
+706,Mumbai,West,Home Office
+707,Hyderabad,South,Consumer
+708,Mumbai,West,Consumer
+709,Jaipur,North,Corporate
+710,Jaipur,North,Corporate
+711,Pune,West,Corporate
+712,Mumbai,West,Consumer
+713,Pune,West,Consumer
+714,Kolkata,East,Consumer
+715,Patna,East,Corporate
+716,Kolkata,East,Consumer
+717,Mumbai,West,Corporate
+718,Jaipur,North,Corporate
+719,Bengaluru,South,Consumer
+720,Mumbai,West,Consumer
+721,Bengaluru,South,Consumer
+722,Patna,East,Home Office
+723,Kolkata,East,Corporate
+724,Hyderabad,South,Consumer
+725,Kolkata,East,Consumer
+726,Hyderabad,South,Consumer
+727,Pune,West,Consumer
+728,Hyderabad,South,Home Office
+729,Jaipur,North,Corporate
+730,Pune,West,Consumer
+731,Pune,West,Home Office
+732,Jaipur,North,Consumer
+733,Patna,East,Home Office
+734,Kolkata,East,Consumer
+735,Bengaluru,South,Corporate
+736,Pune,West,Home Office
+737,Pune,West,Consumer
+738,Delhi,North,Corporate
+739,Pune,West,Home Office
+740,Patna,East,Consumer
+741,Kolkata,East,Consumer
+742,Kolkata,East,Corporate
+743,Pune,West,Consumer
+744,Delhi,North,Consumer
+745,Kolkata,East,Consumer
+746,Delhi,North,Corporate
+747,Mumbai,West,Consumer
+748,Delhi,North,Consumer
+749,Delhi,North,Corporate
+750,Bengaluru,South,Consumer
+751,Patna,East,Corporate
+752,Bengaluru,South,Consumer
+753,Hyderabad,South,Home Office
+754,Patna,East,Corporate
+755,Mumbai,West,Consumer
+756,Jaipur,North,Home Office
+757,Pune,West,Consumer
+758,Jaipur,North,Consumer
+759,Bengaluru,South,Consumer
+760,Pune,West,Corporate
+761,Bengaluru,South,Consumer
+762,Mumbai,West,Consumer
+763,Patna,East,Consumer
+764,Patna,East,Consumer
+765,Delhi,North,Consumer
+766,Kolkata,East,Consumer
+767,Mumbai,West,Consumer
+768,Jaipur,North,Consumer
+769,Bengaluru,South,Corporate
+770,Jaipur,North,Consumer
+771,Pune,West,Corporate
+772,Patna,East,Consumer
+773,Hyderabad,South,Consumer
+774,Pune,West,Consumer
+775,Kolkata,East,Consumer
+776,Patna,East,Consumer
+777,Jaipur,North,Corporate
+778,Hyderabad,South,Consumer
+779,Delhi,North,Consumer
+780,Kolkata,East,Consumer
+781,Patna,East,Consumer
+782,Pune,West,Consumer
+783,Hyderabad,South,Consumer
+784,Hyderabad,South,Consumer
+785,Jaipur,North,Consumer
+786,Mumbai,West,Corporate
+787,Hyderabad,South,Home Office
+788,Pune,West,Consumer
+789,Mumbai,West,Corporate
+790,Hyderabad,South,Corporate
+791,Hyderabad,South,Consumer
+792,Jaipur,North,Corporate
+793,Pune,West,Corporate
+794,Kolkata,East,Home Office
+795,Jaipur,North,Home Office
+796,Delhi,North,Consumer
+797,Patna,East,Consumer
+798,Jaipur,North,Consumer
+799,Delhi,North,Consumer
+800,Jaipur,North,Consumer
+801,Hyderabad,South,Home Office
+802,Delhi,North,Consumer
+803,Mumbai,West,Consumer
+804,Patna,East,Corporate
+805,Pune,West,Consumer
+806,Kolkata,East,Consumer
+807,Mumbai,West,Home Office
+808,Hyderabad,South,Consumer
+809,Jaipur,North,Consumer
+810,Patna,East,Consumer
+811,Hyderabad,South,Home Office
+812,Patna,East,Consumer
+813,Pune,West,Consumer
+814,Delhi,North,Consumer
+815,Kolkata,East,Consumer
+816,Kolkata,East,Home Office
+817,Hyderabad,South,Consumer
+818,Hyderabad,South,Home Office
+819,Pune,West,Consumer
+820,Patna,East,Consumer
+821,Hyderabad,South,Home Office
+822,Pune,West,Consumer
+823,Bengaluru,South,Consumer
+824,Pune,West,Home Office
+825,Mumbai,West,Consumer
+826,Hyderabad,South,Consumer
+827,Pune,West,Home Office
+828,Patna,East,Consumer
+829,Kolkata,East,Consumer
+830,Hyderabad,South,Consumer
+831,Bengaluru,South,Consumer
+832,Bengaluru,South,Consumer
+833,Jaipur,North,Corporate
+834,Bengaluru,South,Consumer
+835,Kolkata,East,Corporate
+836,Kolkata,East,Consumer
+837,Kolkata,East,Consumer
+838,Bengaluru,South,Consumer
+839,Hyderabad,South,Corporate
+840,Patna,East,Consumer
+841,Delhi,North,Consumer
+842,Pune,West,Home Office
+843,Patna,East,Consumer
+844,Hyderabad,South,Consumer
+845,Hyderabad,South,Home Office
+846,Hyderabad,South,Consumer
+847,Bengaluru,South,Consumer
+848,Hyderabad,South,Consumer
+849,Kolkata,East,Consumer
+850,Mumbai,West,Consumer
+851,Patna,East,Corporate
+852,Kolkata,East,Consumer
+853,Patna,East,Corporate
+854,Bengaluru,South,Home Office
+855,Delhi,North,Corporate
+856,Kolkata,East,Corporate
+857,Bengaluru,South,Corporate
+858,Hyderabad,South,Home Office
+859,Pune,West,Consumer
+860,Kolkata,East,Consumer
+861,Patna,East,Consumer
+862,Patna,East,Consumer
+863,Hyderabad,South,Consumer
+864,Kolkata,East,Corporate
+865,Kolkata,East,Consumer
+866,Pune,West,Home Office
+867,Kolkata,East,Consumer
+868,Kolkata,East,Consumer
+869,Jaipur,North,Consumer
+870,Hyderabad,South,Consumer
+871,Jaipur,North,Consumer
+872,Bengaluru,South,Consumer
+873,Hyderabad,South,Consumer
+874,Hyderabad,South,Consumer
+875,Pune,West,Consumer
+876,Mumbai,West,Consumer
+877,Mumbai,West,Consumer
+878,Pune,West,Consumer
+879,Mumbai,West,Consumer
+880,Pune,West,Consumer
+881,Hyderabad,South,Consumer
+882,Kolkata,East,Corporate
+883,Jaipur,North,Home Office
+884,Bengaluru,South,Home Office
+885,Kolkata,East,Consumer
+886,Pune,West,Consumer
+887,Hyderabad,South,Consumer
+888,Bengaluru,South,Corporate
+889,Hyderabad,South,Corporate
+890,Delhi,North,Corporate
+891,Hyderabad,South,Home Office
+892,Pune,West,Consumer
+893,Mumbai,West,Corporate
+894,Patna,East,Corporate
+895,Pune,West,Consumer
+896,Mumbai,West,Home Office
+897,Mumbai,West,Consumer
+898,Hyderabad,South,Home Office
+899,Hyderabad,South,Corporate
+900,Mumbai,West,Consumer
+901,Hyderabad,South,Corporate
+902,Hyderabad,South,Consumer
+903,Bengaluru,South,Corporate
+904,Patna,East,Corporate
+905,Jaipur,North,Corporate
+906,Pune,West,Home Office
+907,Jaipur,North,Consumer
+908,Bengaluru,South,Consumer
+909,Delhi,North,Consumer
+910,Hyderabad,South,Consumer
+911,Kolkata,East,Consumer
+912,Bengaluru,South,Consumer
+913,Jaipur,North,Consumer
+914,Patna,East,Consumer
+915,Mumbai,West,Home Office
+916,Jaipur,North,Consumer
+917,Mumbai,West,Home Office
+918,Kolkata,East,Consumer
+919,Delhi,North,Consumer
+920,Pune,West,Consumer
+921,Kolkata,East,Consumer
+922,Mumbai,West,Consumer
+923,Jaipur,North,Consumer
+924,Bengaluru,South,Consumer
+925,Bengaluru,South,Consumer
+926,Patna,East,Consumer
+927,Mumbai,West,Consumer
+928,Delhi,North,Corporate
+929,Jaipur,North,Consumer
+930,Mumbai,West,Home Office
+931,Mumbai,West,Corporate
+932,Pune,West,Home Office
+933,Delhi,North,Corporate
+934,Pune,West,Consumer
+935,Jaipur,North,Consumer
+936,Patna,East,Consumer
+937,Bengaluru,South,Corporate
+938,Bengaluru,South,Consumer
+939,Jaipur,North,Consumer
+940,Mumbai,West,Home Office
+941,Pune,West,Consumer
+942,Jaipur,North,Consumer
+943,Patna,East,Corporate
+944,Jaipur,North,Consumer
+945,Bengaluru,South,Consumer
+946,Hyderabad,South,Corporate
+947,Patna,East,Consumer
+948,Bengaluru,South,Consumer
+949,Patna,East,Consumer
+950,Delhi,North,Corporate
+951,Hyderabad,South,Consumer
+952,Delhi,North,Home Office
+953,Mumbai,West,Home Office
+954,Jaipur,North,Consumer
+955,Kolkata,East,Consumer
+956,Mumbai,West,Consumer
+957,Jaipur,North,Corporate
+958,Pune,West,Consumer
+959,Patna,East,Consumer
+960,Jaipur,North,Consumer
+961,Bengaluru,South,Home Office
+962,Jaipur,North,Consumer
+963,Kolkata,East,Home Office
+964,Bengaluru,South,Consumer
+965,Patna,East,Home Office
+966,Mumbai,West,Consumer
+967,Mumbai,West,Consumer
+968,Delhi,North,Home Office
+969,Patna,East,Home Office
+970,Hyderabad,South,Consumer
+971,Delhi,North,Consumer
+972,Jaipur,North,Consumer
+973,Jaipur,North,Consumer
+974,Jaipur,North,Consumer
+975,Bengaluru,South,Home Office
+976,Bengaluru,South,Consumer
+977,Hyderabad,South,Corporate
+978,Mumbai,West,Consumer
+979,Delhi,North,Consumer
+980,Mumbai,West,Corporate
+981,Mumbai,West,Consumer
+982,Pune,West,Corporate
+983,Mumbai,West,Consumer
+984,Pune,West,Home Office
+985,Mumbai,West,Corporate
+986,Pune,West,Home Office
+987,Mumbai,West,Consumer
+988,Delhi,North,Consumer
+989,Bengaluru,South,Consumer
+990,Kolkata,East,Consumer
+991,Delhi,North,Consumer
+992,Mumbai,West,Consumer
+993,Bengaluru,South,Consumer
+994,Jaipur,North,Consumer
+995,Mumbai,West,Consumer
+996,Pune,West,Consumer
+997,Mumbai,West,Consumer
+998,Delhi,North,Corporate
+999,Patna,East,Consumer
+1000,Mumbai,West,Consumer
+1001,Kolkata,East,Consumer
+1002,Pune,West,Corporate
+1003,Mumbai,West,Consumer
+1004,Patna,East,Consumer
+1005,Bengaluru,South,Home Office
+1006,Patna,East,Consumer
+1007,Kolkata,East,Home Office
+1008,Mumbai,West,Corporate
+1009,Pune,West,Consumer
+1010,Mumbai,West,Consumer
+1011,Delhi,North,Corporate
+1012,Kolkata,East,Home Office
+1013,Bengaluru,South,Consumer
+1014,Delhi,North,Consumer
+1015,Mumbai,West,Consumer
+1016,Kolkata,East,Consumer
+1017,Jaipur,North,Corporate
+1018,Jaipur,North,Consumer
+1019,Hyderabad,South,Corporate
+1020,Hyderabad,South,Home Office
+1021,Hyderabad,South,Corporate
+1022,Hyderabad,South,Corporate
+1023,Kolkata,East,Corporate
+1024,Kolkata,East,Corporate
+1025,Kolkata,East,Home Office
+1026,Hyderabad,South,Consumer
+1027,Hyderabad,South,Consumer
+1028,Delhi,North,Consumer
+1029,Mumbai,West,Home Office
+1030,Delhi,North,Corporate
+1031,Jaipur,North,Consumer
+1032,Bengaluru,South,Consumer
+1033,Pune,West,Consumer
+1034,Delhi,North,Corporate
+1035,Hyderabad,South,Consumer
+1036,Pune,West,Consumer
+1037,Patna,East,Home Office
+1038,Hyderabad,South,Corporate
+1039,Jaipur,North,Consumer
+1040,Kolkata,East,Consumer
+1041,Pune,West,Home Office
+1042,Kolkata,East,Corporate
+1043,Jaipur,North,Corporate
+1044,Delhi,North,Consumer
+1045,Pune,West,Consumer
+1046,Bengaluru,South,Consumer
+1047,Bengaluru,South,Corporate
+1048,Mumbai,West,Consumer
+1049,Pune,West,Consumer
+1050,Hyderabad,South,Corporate
+1051,Mumbai,West,Home Office
+1052,Delhi,North,Corporate
+1053,Mumbai,West,Consumer
+1054,Patna,East,Consumer
+1055,Hyderabad,South,Consumer
+1056,Patna,East,Consumer
+1057,Jaipur,North,Consumer
+1058,Kolkata,East,Consumer
+1059,Jaipur,North,Consumer
+1060,Delhi,North,Home Office
+1061,Kolkata,East,Home Office
+1062,Pune,West,Consumer
+1063,Bengaluru,South,Consumer
+1064,Pune,West,Consumer
+1065,Kolkata,East,Consumer
+1066,Jaipur,North,Consumer
+1067,Patna,East,Consumer
+1068,Pune,West,Corporate
+1069,Delhi,North,Consumer
+1070,Hyderabad,South,Home Office
+1071,Pune,West,Consumer
+1072,Bengaluru,South,Consumer
+1073,Kolkata,East,Consumer
+1074,Mumbai,West,Consumer
+1075,Jaipur,North,Consumer
+1076,Bengaluru,South,Home Office
+1077,Pune,West,Consumer
+1078,Bengaluru,South,Consumer
+1079,Jaipur,North,Consumer
+1080,Kolkata,East,Consumer
+1081,Patna,East,Consumer
+1082,Patna,East,Consumer
+1083,Patna,East,Corporate
+1084,Mumbai,West,Consumer
+1085,Bengaluru,South,Consumer
+1086,Kolkata,East,Corporate
+1087,Kolkata,East,Home Office
+1088,Patna,East,Consumer
+1089,Pune,West,Consumer
+1090,Bengaluru,South,Consumer
+1091,Mumbai,West,Consumer
+1092,Jaipur,North,Consumer
+1093,Kolkata,East,Corporate
+1094,Jaipur,North,Consumer
+1095,Delhi,North,Corporate
+1096,Hyderabad,South,Consumer
+1097,Kolkata,East,Home Office
+1098,Kolkata,East,Corporate
+1099,Hyderabad,South,Consumer
+1100,Jaipur,North,Consumer
+1101,Jaipur,North,Consumer
+1102,Jaipur,North,Home Office
+1103,Patna,East,Consumer
+1104,Bengaluru,South,Consumer
+1105,Delhi,North,Consumer
+1106,Bengaluru,South,Corporate
+1107,Bengaluru,South,Consumer
+1108,Patna,East,Consumer
+1109,Patna,East,Home Office
+1110,Hyderabad,South,Consumer
+1111,Pune,West,Corporate
+1112,Bengaluru,South,Consumer
+1113,Bengaluru,South,Consumer
+1114,Delhi,North,Home Office
+1115,Bengaluru,South,Corporate
+1116,Jaipur,North,Corporate
+1117,Patna,East,Consumer
+1118,Mumbai,West,Consumer
+1119,Pune,West,Consumer
+1120,Jaipur,North,Consumer
+1121,Hyderabad,South,Consumer
+1122,Hyderabad,South,Consumer
+1123,Delhi,North,Consumer
+1124,Bengaluru,South,Consumer
+1125,Kolkata,East,Consumer
+1126,Kolkata,East,Consumer
+1127,Kolkata,East,Home Office
+1128,Pune,West,Corporate
+1129,Mumbai,West,Consumer
+1130,Pune,West,Corporate
+1131,Jaipur,North,Corporate
+1132,Pune,West,Consumer
+1133,Kolkata,East,Consumer
+1134,Kolkata,East,Consumer
+1135,Mumbai,West,Consumer
+1136,Hyderabad,South,Corporate
+1137,Pune,West,Home Office
+1138,Delhi,North,Consumer
+1139,Pune,West,Corporate
+1140,Mumbai,West,Consumer
+1141,Patna,East,Consumer
+1142,Delhi,North,Corporate
+1143,Patna,East,Consumer
+1144,Kolkata,East,Consumer
+1145,Delhi,North,Consumer
+1146,Jaipur,North,Home Office
+1147,Mumbai,West,Consumer
+1148,Kolkata,East,Consumer
+1149,Pune,West,Consumer
+1150,Kolkata,East,Consumer
+1151,Delhi,North,Consumer
+1152,Mumbai,West,Corporate
+1153,Jaipur,North,Corporate
+1154,Patna,East,Home Office
+1155,Delhi,North,Corporate
+1156,Mumbai,West,Consumer
+1157,Hyderabad,South,Consumer
+1158,Kolkata,East,Consumer
+1159,Jaipur,North,Consumer
+1160,Delhi,North,Home Office
+1161,Mumbai,West,Corporate
+1162,Jaipur,North,Home Office
+1163,Kolkata,East,Consumer
+1164,Mumbai,West,Consumer
+1165,Mumbai,West,Consumer
+1166,Hyderabad,South,Consumer
+1167,Hyderabad,South,Consumer
+1168,Jaipur,North,Consumer
+1169,Patna,East,Consumer
+1170,Patna,East,Home Office
+1171,Pune,West,Consumer
+1172,Pune,West,Consumer
+1173,Jaipur,North,Corporate
+1174,Bengaluru,South,Consumer
+1175,Hyderabad,South,Home Office
+1176,Delhi,North,Corporate
+1177,Delhi,North,Consumer
+1178,Bengaluru,South,Corporate
+1179,Delhi,North,Corporate
+1180,Hyderabad,South,Corporate
+1181,Mumbai,West,Corporate
+1182,Patna,East,Corporate
+1183,Pune,West,Consumer
+1184,Jaipur,North,Consumer
+1185,Jaipur,North,Corporate
+1186,Delhi,North,Home Office
+1187,Bengaluru,South,Consumer
+1188,Mumbai,West,Corporate
+1189,Mumbai,West,Consumer
+1190,Hyderabad,South,Corporate
+1191,Jaipur,North,Home Office
+1192,Delhi,North,Consumer
+1193,Bengaluru,South,Consumer
+1194,Pune,West,Consumer
+1195,Mumbai,West,Consumer
+1196,Pune,West,Consumer
+1197,Pune,West,Consumer
+1198,Patna,East,Consumer
+1199,Kolkata,East,Consumer
+1200,Mumbai,West,Consumer
+1201,Patna,East,Corporate
+1202,Jaipur,North,Corporate
+1203,Patna,East,Corporate
+1204,Kolkata,East,Corporate
+1205,Pune,West,Corporate
+1206,Patna,East,Consumer
+1207,Mumbai,West,Corporate
+1208,Pune,West,Consumer
+1209,Delhi,North,Consumer
+1210,Patna,East,Consumer
+1211,Mumbai,West,Home Office
+1212,Kolkata,East,Corporate
+1213,Jaipur,North,Consumer
+1214,Kolkata,East,Consumer
+1215,Hyderabad,South,Consumer
+1216,Hyderabad,South,Corporate
+1217,Mumbai,West,Corporate
+1218,Pune,West,Consumer
+1219,Kolkata,East,Consumer
+1220,Jaipur,North,Consumer
+1221,Pune,West,Consumer
+1222,Mumbai,West,Home Office
+1223,Patna,East,Corporate
+1224,Pune,West,Consumer
+1225,Jaipur,North,Consumer
+1226,Patna,East,Consumer
+1227,Hyderabad,South,Consumer
+1228,Patna,East,Consumer
+1229,Bengaluru,South,Consumer
+1230,Delhi,North,Home Office
+1231,Kolkata,East,Consumer
+1232,Pune,West,Consumer
+1233,Patna,East,Consumer
+1234,Pune,West,Consumer
+1235,Pune,West,Corporate
+1236,Delhi,North,Consumer
+1237,Hyderabad,South,Corporate
+1238,Hyderabad,South,Corporate
+1239,Delhi,North,Consumer
+1240,Hyderabad,South,Corporate
+1241,Mumbai,West,Home Office
+1242,Kolkata,East,Consumer
+1243,Patna,East,Consumer
+1244,Jaipur,North,Home Office
+1245,Patna,East,Home Office
+1246,Patna,East,Consumer
+1247,Kolkata,East,Consumer
+1248,Jaipur,North,Consumer
+1249,Delhi,North,Corporate
+1250,Patna,East,Consumer
+1251,Bengaluru,South,Consumer
+1252,Jaipur,North,Corporate
+1253,Hyderabad,South,Home Office
+1254,Kolkata,East,Corporate
+1255,Pune,West,Consumer
+1256,Hyderabad,South,Consumer
+1257,Bengaluru,South,Home Office
+1258,Mumbai,West,Home Office
+1259,Mumbai,West,Consumer
+1260,Kolkata,East,Corporate
+1261,Delhi,North,Consumer
+1262,Patna,East,Consumer
+1263,Jaipur,North,Consumer
+1264,Kolkata,East,Consumer
+1265,Bengaluru,South,Consumer
+1266,Hyderabad,South,Corporate
+1267,Hyderabad,South,Consumer
+1268,Delhi,North,Consumer
+1269,Patna,East,Consumer
+1270,Hyderabad,South,Consumer
+1271,Delhi,North,Consumer
+1272,Hyderabad,South,Consumer
+1273,Patna,East,Consumer
+1274,Pune,West,Corporate
+1275,Kolkata,East,Home Office
+1276,Pune,West,Consumer
+1277,Pune,West,Home Office
+1278,Kolkata,East,Home Office
+1279,Hyderabad,South,Corporate
+1280,Kolkata,East,Corporate
+1281,Pune,West,Corporate
+1282,Pune,West,Corporate
+1283,Jaipur,North,Corporate
+1284,Kolkata,East,Consumer
+1285,Jaipur,North,Home Office
+1286,Hyderabad,South,Consumer
+1287,Patna,East,Corporate
+1288,Bengaluru,South,Consumer
+1289,Hyderabad,South,Consumer
+1290,Mumbai,West,Consumer
+1291,Bengaluru,South,Consumer
+1292,Kolkata,East,Consumer
+1293,Jaipur,North,Consumer
+1294,Hyderabad,South,Consumer
+1295,Patna,East,Consumer
+1296,Mumbai,West,Consumer
+1297,Delhi,North,Home Office
+1298,Pune,West,Consumer
+1299,Mumbai,West,Consumer
+1300,Hyderabad,South,Consumer
+1301,Kolkata,East,Consumer
+1302,Jaipur,North,Consumer
+1303,Pune,West,Corporate
+1304,Patna,East,Home Office
+1305,Mumbai,West,Consumer
+1306,Pune,West,Corporate
+1307,Delhi,North,Consumer
+1308,Bengaluru,South,Consumer
+1309,Jaipur,North,Consumer
+1310,Kolkata,East,Consumer
+1311,Mumbai,West,Corporate
+1312,Delhi,North,Corporate
+1313,Kolkata,East,Corporate
+1314,Kolkata,East,Consumer
+1315,Patna,East,Corporate
+1316,Delhi,North,Consumer
+1317,Pune,West,Consumer
+1318,Mumbai,West,Consumer
+1319,Jaipur,North,Corporate
+1320,Jaipur,North,Home Office
+1321,Hyderabad,South,Consumer
+1322,Delhi,North,Consumer
+1323,Mumbai,West,Corporate
+1324,Patna,East,Corporate
+1325,Kolkata,East,Consumer
+1326,Bengaluru,South,Corporate
+1327,Pune,West,Corporate
+1328,Hyderabad,South,Home Office
+1329,Pune,West,Consumer
+1330,Delhi,North,Home Office
+1331,Jaipur,North,Consumer
+1332,Pune,West,Corporate
+1333,Jaipur,North,Consumer
+1334,Kolkata,East,Consumer
+1335,Mumbai,West,Consumer
+1336,Patna,East,Consumer
+1337,Pune,West,Consumer
+1338,Delhi,North,Consumer
+1339,Kolkata,East,Consumer
+1340,Jaipur,North,Consumer
+1341,Mumbai,West,Corporate
+1342,Bengaluru,South,Home Office
+1343,Hyderabad,South,Corporate
+1344,Mumbai,West,Consumer
+1345,Bengaluru,South,Consumer
+1346,Patna,East,Home Office
+1347,Kolkata,East,Consumer
+1348,Pune,West,Consumer
+1349,Pune,West,Home Office
+1350,Mumbai,West,Home Office
+1351,Hyderabad,South,Consumer
+1352,Jaipur,North,Corporate
+1353,Jaipur,North,Consumer
+1354,Patna,East,Corporate
+1355,Bengaluru,South,Consumer
+1356,Jaipur,North,Consumer
+1357,Delhi,North,Corporate
+1358,Bengaluru,South,Consumer
+1359,Hyderabad,South,Corporate
+1360,Delhi,North,Consumer
+1361,Hyderabad,South,Home Office
+1362,Hyderabad,South,Corporate
+1363,Delhi,North,Consumer
+1364,Bengaluru,South,Corporate
+1365,Mumbai,West,Consumer
+1366,Hyderabad,South,Consumer
+1367,Delhi,North,Consumer
+1368,Jaipur,North,Home Office
+1369,Patna,East,Corporate
+1370,Pune,West,Home Office
+1371,Patna,East,Home Office
+1372,Delhi,North,Home Office
+1373,Jaipur,North,Consumer
+1374,Jaipur,North,Home Office
+1375,Patna,East,Consumer
+1376,Patna,East,Consumer
+1377,Patna,East,Consumer
+1378,Kolkata,East,Consumer
+1379,Mumbai,West,Consumer
+1380,Mumbai,West,Consumer
+1381,Patna,East,Consumer
+1382,Delhi,North,Consumer
+1383,Delhi,North,Home Office
+1384,Patna,East,Corporate
+1385,Jaipur,North,Consumer
+1386,Bengaluru,South,Consumer
+1387,Mumbai,West,Consumer
+1388,Delhi,North,Consumer
+1389,Patna,East,Corporate
+1390,Patna,East,Consumer
+1391,Delhi,North,Corporate
+1392,Mumbai,West,Corporate
+1393,Patna,East,Consumer
+1394,Pune,West,Home Office
+1395,Bengaluru,South,Consumer
+1396,Mumbai,West,Home Office
+1397,Mumbai,West,Corporate
+1398,Pune,West,Corporate
+1399,Hyderabad,South,Corporate
+1400,Delhi,North,Corporate
+1401,Kolkata,East,Home Office
+1402,Bengaluru,South,Consumer
+1403,Delhi,North,Corporate
+1404,Delhi,North,Corporate
+1405,Bengaluru,South,Consumer
+1406,Bengaluru,South,Home Office
+1407,Delhi,North,Consumer
+1408,Kolkata,East,Consumer
+1409,Hyderabad,South,Consumer
+1410,Delhi,North,Consumer
+1411,Hyderabad,South,Corporate
+1412,Mumbai,West,Consumer
+1413,Delhi,North,Consumer
+1414,Kolkata,East,Consumer
+1415,Mumbai,West,Consumer
+1416,Kolkata,East,Corporate
+1417,Pune,West,Home Office
+1418,Jaipur,North,Consumer
+1419,Kolkata,East,Consumer
+1420,Jaipur,North,Consumer
+1421,Patna,East,Corporate
+1422,Patna,East,Consumer
+1423,Mumbai,West,Consumer
+1424,Pune,West,Consumer
+1425,Delhi,North,Consumer
+1426,Kolkata,East,Consumer
+1427,Pune,West,Consumer
+1428,Patna,East,Corporate
+1429,Delhi,North,Corporate
+1430,Kolkata,East,Consumer
+1431,Jaipur,North,Corporate
+1432,Bengaluru,South,Home Office
+1433,Bengaluru,South,Consumer
+1434,Mumbai,West,Consumer
+1435,Delhi,North,Consumer
+1436,Hyderabad,South,Corporate
+1437,Jaipur,North,Consumer
+1438,Pune,West,Corporate
+1439,Delhi,North,Consumer
+1440,Patna,East,Consumer
+1441,Kolkata,East,Home Office
+1442,Mumbai,West,Consumer
+1443,Patna,East,Home Office
+1444,Jaipur,North,Home Office
+1445,Bengaluru,South,Home Office
+1446,Hyderabad,South,Consumer
+1447,Patna,East,Corporate
+1448,Patna,East,Consumer
+1449,Pune,West,Consumer
+1450,Hyderabad,South,Home Office
+1451,Delhi,North,Corporate
+1452,Hyderabad,South,Consumer
+1453,Hyderabad,South,Consumer
+1454,Bengaluru,South,Corporate
+1455,Mumbai,West,Corporate
+1456,Hyderabad,South,Consumer
+1457,Patna,East,Home Office
+1458,Jaipur,North,Consumer
+1459,Delhi,North,Consumer
+1460,Mumbai,West,Corporate
+1461,Kolkata,East,Home Office
+1462,Delhi,North,Consumer
+1463,Hyderabad,South,Consumer
+1464,Hyderabad,South,Consumer
+1465,Kolkata,East,Home Office
+1466,Hyderabad,South,Consumer
+1467,Pune,West,Consumer
+1468,Jaipur,North,Home Office
+1469,Kolkata,East,Consumer
+1470,Hyderabad,South,Consumer
+1471,Patna,East,Consumer
+1472,Pune,West,Corporate
+1473,Jaipur,North,Consumer
+1474,Bengaluru,South,Consumer
+1475,Patna,East,Consumer
+1476,Delhi,North,Corporate
+1477,Jaipur,North,Corporate
+1478,Jaipur,North,Consumer
+1479,Bengaluru,South,Consumer
+1480,Jaipur,North,Home Office
+1481,Bengaluru,South,Consumer
+1482,Hyderabad,South,Consumer
+1483,Delhi,North,Consumer
+1484,Hyderabad,South,Consumer
+1485,Jaipur,North,Consumer
+1486,Kolkata,East,Consumer
+1487,Bengaluru,South,Consumer
+1488,Hyderabad,South,Consumer
+1489,Hyderabad,South,Corporate
+1490,Mumbai,West,Consumer
+1491,Delhi,North,Consumer
+1492,Jaipur,North,Corporate
+1493,Hyderabad,South,Consumer
+1494,Delhi,North,Corporate
+1495,Jaipur,North,Consumer
+1496,Jaipur,North,Corporate
+1497,Mumbai,West,Consumer
+1498,Kolkata,East,Consumer
+1499,Jaipur,North,Consumer
+1500,Kolkata,East,Consumer
+1501,Mumbai,West,Consumer
+1502,Delhi,North,Corporate
+1503,Bengaluru,South,Corporate
+1504,Delhi,North,Consumer
+1505,Mumbai,West,Home Office
+1506,Bengaluru,South,Corporate
+1507,Patna,East,Home Office
+1508,Jaipur,North,Corporate
+1509,Kolkata,East,Corporate
+1510,Pune,West,Consumer
+1511,Delhi,North,Corporate
+1512,Bengaluru,South,Home Office
+1513,Pune,West,Consumer
+1514,Delhi,North,Consumer
+1515,Bengaluru,South,Consumer
+1516,Patna,East,Home Office
+1517,Jaipur,North,Consumer
+1518,Hyderabad,South,Corporate
+1519,Jaipur,North,Corporate
+1520,Jaipur,North,Home Office
+1521,Kolkata,East,Consumer
+1522,Pune,West,Corporate
+1523,Bengaluru,South,Home Office
+1524,Bengaluru,South,Consumer
+1525,Mumbai,West,Corporate
+1526,Hyderabad,South,Consumer
+1527,Delhi,North,Corporate
+1528,Bengaluru,South,Consumer
+1529,Hyderabad,South,Consumer
+1530,Patna,East,Consumer
+1531,Hyderabad,South,Consumer
+1532,Hyderabad,South,Consumer
+1533,Patna,East,Corporate
+1534,Bengaluru,South,Consumer
+1535,Kolkata,East,Consumer
+1536,Hyderabad,South,Corporate
+1537,Bengaluru,South,Corporate
+1538,Hyderabad,South,Consumer
+1539,Pune,West,Home Office
+1540,Mumbai,West,Consumer
+1541,Jaipur,North,Corporate
+1542,Bengaluru,South,Consumer
+1543,Hyderabad,South,Corporate
+1544,Mumbai,West,Home Office
+1545,Bengaluru,South,Corporate
+1546,Mumbai,West,Consumer
+1547,Pune,West,Corporate
+1548,Kolkata,East,Consumer
+1549,Jaipur,North,Corporate
+1550,Hyderabad,South,Corporate
+1551,Delhi,North,Home Office
+1552,Kolkata,East,Consumer
+1553,Mumbai,West,Consumer
+1554,Mumbai,West,Consumer
+1555,Jaipur,North,Consumer
+1556,Bengaluru,South,Consumer
+1557,Patna,East,Consumer
+1558,Kolkata,East,Corporate
+1559,Patna,East,Consumer
+1560,Kolkata,East,Consumer
+1561,Delhi,North,Consumer
+1562,Delhi,North,Home Office
+1563,Bengaluru,South,Corporate
+1564,Patna,East,Consumer
+1565,Mumbai,West,Consumer
+1566,Jaipur,North,Consumer
+1567,Patna,East,Consumer
+1568,Mumbai,West,Consumer
+1569,Patna,East,Consumer
+1570,Patna,East,Home Office
+1571,Hyderabad,South,Consumer
+1572,Delhi,North,Corporate
+1573,Pune,West,Consumer
+1574,Kolkata,East,Home Office
+1575,Bengaluru,South,Home Office
+1576,Delhi,North,Corporate
+1577,Mumbai,West,Consumer
+1578,Kolkata,East,Consumer
+1579,Hyderabad,South,Corporate
+1580,Mumbai,West,Corporate
+1581,Delhi,North,Consumer
+1582,Bengaluru,South,Consumer
+1583,Mumbai,West,Consumer
+1584,Jaipur,North,Corporate
+1585,Pune,West,Corporate
+1586,Delhi,North,Corporate
+1587,Kolkata,East,Corporate
+1588,Hyderabad,South,Consumer
+1589,Kolkata,East,Consumer
+1590,Hyderabad,South,Consumer
+1591,Pune,West,Corporate
+1592,Delhi,North,Consumer
+1593,Jaipur,North,Consumer
+1594,Hyderabad,South,Consumer
+1595,Pune,West,Consumer
+1596,Bengaluru,South,Consumer
+1597,Pune,West,Consumer
+1598,Pune,West,Consumer
+1599,Kolkata,East,Corporate
+1600,Pune,West,Consumer
+1601,Delhi,North,Consumer
+1602,Pune,West,Consumer
+1603,Kolkata,East,Corporate
+1604,Delhi,North,Consumer
+1605,Hyderabad,South,Corporate
+1606,Patna,East,Home Office
+1607,Bengaluru,South,Corporate
+1608,Mumbai,West,Consumer
+1609,Bengaluru,South,Corporate
+1610,Bengaluru,South,Consumer
+1611,Kolkata,East,Consumer
+1612,Bengaluru,South,Consumer
+1613,Pune,West,Consumer
+1614,Pune,West,Consumer
+1615,Hyderabad,South,Consumer
+1616,Bengaluru,South,Consumer
+1617,Kolkata,East,Consumer
+1618,Mumbai,West,Consumer
+1619,Hyderabad,South,Home Office
+1620,Patna,East,Consumer
+1621,Delhi,North,Corporate
+1622,Hyderabad,South,Consumer
+1623,Patna,East,Consumer
+1624,Hyderabad,South,Consumer
+1625,Mumbai,West,Consumer
+1626,Patna,East,Consumer
+1627,Mumbai,West,Consumer
+1628,Mumbai,West,Consumer
+1629,Jaipur,North,Consumer
+1630,Bengaluru,South,Consumer
+1631,Mumbai,West,Consumer
+1632,Patna,East,Consumer
+1633,Hyderabad,South,Consumer
+1634,Patna,East,Consumer
+1635,Jaipur,North,Consumer
+1636,Mumbai,West,Consumer
+1637,Bengaluru,South,Consumer
+1638,Mumbai,West,Home Office
+1639,Bengaluru,South,Consumer
+1640,Delhi,North,Consumer
+1641,Pune,West,Consumer
+1642,Hyderabad,South,Home Office
+1643,Jaipur,North,Corporate
+1644,Mumbai,West,Corporate
+1645,Bengaluru,South,Home Office
+1646,Delhi,North,Consumer
+1647,Delhi,North,Home Office
+1648,Pune,West,Consumer
+1649,Patna,East,Corporate
+1650,Kolkata,East,Consumer
+1651,Bengaluru,South,Consumer
+1652,Hyderabad,South,Home Office
+1653,Hyderabad,South,Consumer
+1654,Mumbai,West,Home Office
+1655,Bengaluru,South,Consumer
+1656,Bengaluru,South,Corporate
+1657,Kolkata,East,Home Office
+1658,Kolkata,East,Consumer
+1659,Kolkata,East,Home Office
+1660,Delhi,North,Consumer
+1661,Mumbai,West,Corporate
+1662,Mumbai,West,Consumer
+1663,Bengaluru,South,Consumer
+1664,Mumbai,West,Corporate
+1665,Mumbai,West,Consumer
+1666,Jaipur,North,Consumer
+1667,Kolkata,East,Consumer
+1668,Pune,West,Home Office
+1669,Mumbai,West,Consumer
+1670,Pune,West,Corporate
+1671,Kolkata,East,Home Office
+1672,Mumbai,West,Consumer
+1673,Delhi,North,Consumer
+1674,Kolkata,East,Corporate
+1675,Pune,West,Consumer
+1676,Patna,East,Consumer
+1677,Bengaluru,South,Corporate
+1678,Jaipur,North,Consumer
+1679,Patna,East,Consumer
+1680,Mumbai,West,Corporate
+1681,Patna,East,Consumer
+1682,Hyderabad,South,Consumer
+1683,Hyderabad,South,Consumer
+1684,Kolkata,East,Home Office
+1685,Delhi,North,Corporate
+1686,Mumbai,West,Consumer
+1687,Jaipur,North,Consumer
+1688,Jaipur,North,Consumer
+1689,Patna,East,Consumer
+1690,Hyderabad,South,Consumer
+1691,Kolkata,East,Home Office
+1692,Patna,East,Consumer
+1693,Pune,West,Corporate
+1694,Jaipur,North,Consumer
+1695,Bengaluru,South,Consumer
+1696,Pune,West,Consumer
+1697,Jaipur,North,Consumer
+1698,Bengaluru,South,Corporate
+1699,Delhi,North,Home Office
+1700,Patna,East,Home Office
+1701,Delhi,North,Consumer
+1702,Bengaluru,South,Corporate
+1703,Pune,West,Consumer
+1704,Bengaluru,South,Home Office
+1705,Patna,East,Consumer
+1706,Kolkata,East,Consumer
+1707,Patna,East,Consumer
+1708,Patna,East,Consumer
+1709,Bengaluru,South,Consumer
+1710,Bengaluru,South,Home Office
+1711,Delhi,North,Corporate
+1712,Jaipur,North,Home Office
+1713,Patna,East,Consumer
+1714,Pune,West,Consumer
+1715,Pune,West,Consumer
+1716,Patna,East,Consumer
+1717,Pune,West,Consumer
+1718,Jaipur,North,Consumer
+1719,Jaipur,North,Consumer
+1720,Mumbai,West,Consumer
+1721,Hyderabad,South,Consumer
+1722,Pune,West,Corporate
+1723,Pune,West,Consumer
+1724,Pune,West,Home Office
+1725,Mumbai,West,Consumer
+1726,Kolkata,East,Corporate
+1727,Patna,East,Corporate
+1728,Mumbai,West,Corporate
+1729,Jaipur,North,Corporate
+1730,Hyderabad,South,Home Office
+1731,Kolkata,East,Corporate
+1732,Patna,East,Consumer
+1733,Pune,West,Consumer
+1734,Kolkata,East,Corporate
+1735,Kolkata,East,Consumer
+1736,Kolkata,East,Consumer
+1737,Mumbai,West,Consumer
+1738,Hyderabad,South,Consumer
+1739,Hyderabad,South,Consumer
+1740,Bengaluru,South,Corporate
+1741,Jaipur,North,Corporate
+1742,Pune,West,Corporate
+1743,Jaipur,North,Consumer
+1744,Hyderabad,South,Consumer
+1745,Bengaluru,South,Consumer
+1746,Patna,East,Consumer
+1747,Patna,East,Corporate
+1748,Jaipur,North,Consumer
+1749,Kolkata,East,Home Office
+1750,Pune,West,Consumer
+1751,Patna,East,Corporate
+1752,Patna,East,Consumer
+1753,Pune,West,Consumer
+1754,Jaipur,North,Corporate
+1755,Pune,West,Consumer
+1756,Delhi,North,Corporate
+1757,Delhi,North,Consumer
+1758,Mumbai,West,Consumer
+1759,Mumbai,West,Consumer
+1760,Mumbai,West,Corporate
+1761,Jaipur,North,Consumer
+1762,Jaipur,North,Home Office
+1763,Hyderabad,South,Corporate
+1764,Mumbai,West,Corporate
+1765,Mumbai,West,Consumer
+1766,Patna,East,Corporate
+1767,Mumbai,West,Home Office
+1768,Jaipur,North,Consumer
+1769,Hyderabad,South,Consumer
+1770,Bengaluru,South,Consumer
+1771,Delhi,North,Consumer
+1772,Jaipur,North,Corporate
+1773,Delhi,North,Consumer
+1774,Jaipur,North,Consumer
+1775,Kolkata,East,Consumer
+1776,Bengaluru,South,Consumer
+1777,Delhi,North,Consumer
+1778,Bengaluru,South,Home Office
+1779,Delhi,North,Corporate
+1780,Pune,West,Consumer
+1781,Hyderabad,South,Corporate
+1782,Delhi,North,Consumer
+1783,Hyderabad,South,Consumer
+1784,Patna,East,Consumer
+1785,Pune,West,Home Office
+1786,Bengaluru,South,Corporate
+1787,Bengaluru,South,Corporate
+1788,Hyderabad,South,Consumer
+1789,Jaipur,North,Consumer
+1790,Kolkata,East,Corporate
+1791,Mumbai,West,Consumer
+1792,Patna,East,Home Office
+1793,Delhi,North,Corporate
+1794,Delhi,North,Consumer
+1795,Jaipur,North,Corporate
+1796,Bengaluru,South,Home Office
+1797,Patna,East,Consumer
+1798,Bengaluru,South,Corporate
+1799,Jaipur,North,Home Office
+1800,Mumbai,West,Consumer
+1801,Hyderabad,South,Home Office
+1802,Jaipur,North,Consumer
+1803,Jaipur,North,Corporate
+1804,Delhi,North,Corporate
+1805,Bengaluru,South,Corporate
+1806,Hyderabad,South,Consumer
+1807,Hyderabad,South,Corporate
+1808,Jaipur,North,Consumer
+1809,Hyderabad,South,Consumer
+1810,Patna,East,Consumer
+1811,Bengaluru,South,Consumer
+1812,Pune,West,Consumer
+1813,Pune,West,Consumer
+1814,Jaipur,North,Home Office
+1815,Patna,East,Consumer
+1816,Hyderabad,South,Consumer
+1817,Bengaluru,South,Consumer
+1818,Delhi,North,Consumer
+1819,Bengaluru,South,Corporate
+1820,Delhi,North,Consumer
+1821,Delhi,North,Consumer
+1822,Kolkata,East,Home Office
+1823,Delhi,North,Corporate
+1824,Patna,East,Corporate
+1825,Kolkata,East,Home Office
+1826,Patna,East,Home Office
+1827,Hyderabad,South,Consumer
+1828,Patna,East,Corporate
+1829,Mumbai,West,Corporate
+1830,Patna,East,Consumer
+1831,Delhi,North,Consumer
+1832,Patna,East,Consumer
+1833,Mumbai,West,Corporate
+1834,Hyderabad,South,Corporate
+1835,Jaipur,North,Corporate
+1836,Bengaluru,South,Consumer
+1837,Patna,East,Consumer
+1838,Delhi,North,Consumer
+1839,Bengaluru,South,Consumer
+1840,Mumbai,West,Home Office
+1841,Jaipur,North,Home Office
+1842,Hyderabad,South,Home Office
+1843,Kolkata,East,Home Office
+1844,Kolkata,East,Home Office
+1845,Pune,West,Consumer
+1846,Mumbai,West,Consumer
+1847,Jaipur,North,Consumer
+1848,Mumbai,West,Consumer
+1849,Mumbai,West,Consumer
+1850,Bengaluru,South,Consumer
+1851,Hyderabad,South,Home Office
+1852,Delhi,North,Consumer
+1853,Jaipur,North,Home Office
+1854,Bengaluru,South,Corporate
+1855,Hyderabad,South,Corporate
+1856,Kolkata,East,Corporate
+1857,Delhi,North,Consumer
+1858,Mumbai,West,Corporate
+1859,Mumbai,West,Consumer
+1860,Pune,West,Home Office
+1861,Pune,West,Consumer
+1862,Delhi,North,Consumer
+1863,Kolkata,East,Corporate
+1864,Delhi,North,Corporate
+1865,Kolkata,East,Consumer
+1866,Jaipur,North,Corporate
+1867,Hyderabad,South,Consumer
+1868,Kolkata,East,Corporate
+1869,Hyderabad,South,Consumer
+1870,Kolkata,East,Consumer
+1871,Hyderabad,South,Consumer
+1872,Bengaluru,South,Consumer
+1873,Mumbai,West,Consumer
+1874,Patna,East,Consumer
+1875,Jaipur,North,Consumer
+1876,Hyderabad,South,Consumer
+1877,Bengaluru,South,Consumer
+1878,Patna,East,Consumer
+1879,Pune,West,Corporate
+1880,Hyderabad,South,Home Office
+1881,Jaipur,North,Consumer
+1882,Delhi,North,Home Office
+1883,Bengaluru,South,Consumer
+1884,Kolkata,East,Consumer
+1885,Mumbai,West,Corporate
+1886,Bengaluru,South,Corporate
+1887,Pune,West,Corporate
+1888,Jaipur,North,Consumer
+1889,Hyderabad,South,Corporate
+1890,Jaipur,North,Consumer
+1891,Bengaluru,South,Consumer
+1892,Bengaluru,South,Consumer
+1893,Patna,East,Home Office
+1894,Pune,West,Consumer
+1895,Bengaluru,South,Corporate
+1896,Kolkata,East,Corporate
+1897,Mumbai,West,Corporate
+1898,Kolkata,East,Corporate
+1899,Pune,West,Home Office
+1900,Delhi,North,Consumer
+1901,Mumbai,West,Consumer
+1902,Mumbai,West,Consumer
+1903,Pune,West,Consumer
+1904,Bengaluru,South,Consumer
+1905,Delhi,North,Consumer
+1906,Bengaluru,South,Consumer
+1907,Delhi,North,Consumer
+1908,Bengaluru,South,Consumer
+1909,Hyderabad,South,Home Office
+1910,Patna,East,Consumer
+1911,Hyderabad,South,Home Office
+1912,Patna,East,Home Office
+1913,Hyderabad,South,Consumer
+1914,Kolkata,East,Corporate
+1915,Delhi,North,Corporate
+1916,Mumbai,West,Corporate
+1917,Delhi,North,Consumer
+1918,Jaipur,North,Consumer
+1919,Jaipur,North,Consumer
+1920,Mumbai,West,Corporate
+1921,Jaipur,North,Home Office
+1922,Mumbai,West,Corporate
+1923,Kolkata,East,Corporate
+1924,Jaipur,North,Home Office
+1925,Delhi,North,Corporate
+1926,Bengaluru,South,Consumer
+1927,Delhi,North,Home Office
+1928,Bengaluru,South,Consumer
+1929,Bengaluru,South,Consumer
+1930,Patna,East,Consumer
+1931,Hyderabad,South,Home Office
+1932,Jaipur,North,Consumer
+1933,Kolkata,East,Consumer
+1934,Patna,East,Consumer
+1935,Bengaluru,South,Consumer
+1936,Bengaluru,South,Consumer
+1937,Delhi,North,Corporate
+1938,Mumbai,West,Home Office
+1939,Patna,East,Consumer
+1940,Bengaluru,South,Consumer
+1941,Bengaluru,South,Consumer
+1942,Delhi,North,Consumer
+1943,Kolkata,East,Consumer
+1944,Hyderabad,South,Corporate
+1945,Jaipur,North,Corporate
+1946,Hyderabad,South,Consumer
+1947,Bengaluru,South,Consumer
+1948,Patna,East,Consumer
+1949,Hyderabad,South,Consumer
+1950,Delhi,North,Home Office
+1951,Patna,East,Corporate
+1952,Mumbai,West,Home Office
+1953,Hyderabad,South,Home Office
+1954,Jaipur,North,Corporate
+1955,Patna,East,Home Office
+1956,Jaipur,North,Consumer
+1957,Mumbai,West,Consumer
+1958,Mumbai,West,Consumer
+1959,Pune,West,Consumer
+1960,Bengaluru,South,Consumer
+1961,Kolkata,East,Consumer
+1962,Patna,East,Corporate
+1963,Bengaluru,South,Corporate
+1964,Kolkata,East,Consumer
+1965,Kolkata,East,Consumer
+1966,Pune,West,Corporate
+1967,Delhi,North,Consumer
+1968,Jaipur,North,Consumer
+1969,Kolkata,East,Consumer
+1970,Bengaluru,South,Consumer
+1971,Kolkata,East,Consumer
+1972,Patna,East,Corporate
+1973,Pune,West,Corporate
+1974,Delhi,North,Corporate
+1975,Mumbai,West,Consumer
+1976,Hyderabad,South,Corporate
+1977,Patna,East,Corporate
+1978,Delhi,North,Consumer
+1979,Hyderabad,South,Corporate
+1980,Kolkata,East,Consumer
+1981,Pune,West,Consumer
+1982,Mumbai,West,Consumer
+1983,Hyderabad,South,Consumer
+1984,Kolkata,East,Consumer
+1985,Pune,West,Consumer
+1986,Kolkata,East,Consumer
+1987,Kolkata,East,Home Office
+1988,Bengaluru,South,Consumer
+1989,Bengaluru,South,Consumer
+1990,Patna,East,Consumer
+1991,Mumbai,West,Home Office
+1992,Jaipur,North,Consumer
+1993,Delhi,North,Home Office
+1994,Pune,West,Consumer
+1995,Kolkata,East,Consumer
+1996,Hyderabad,South,Consumer
+1997,Mumbai,West,Consumer
+1998,Patna,East,Corporate
+1999,Delhi,North,Home Office
+2000,Delhi,North,Consumer
+2001,Patna,East,Home Office
+2002,Hyderabad,South,Consumer
+2003,Jaipur,North,Consumer
+2004,Jaipur,North,Consumer
+2005,Kolkata,East,Consumer
+2006,Bengaluru,South,Corporate
+2007,Jaipur,North,Consumer
+2008,Bengaluru,South,Consumer
+2009,Kolkata,East,Consumer
+2010,Pune,West,Consumer
+2011,Jaipur,North,Consumer
+2012,Jaipur,North,Corporate
+2013,Bengaluru,South,Consumer
+2014,Patna,East,Consumer
+2015,Pune,West,Consumer
+2016,Delhi,North,Consumer
+2017,Jaipur,North,Consumer
+2018,Pune,West,Corporate
+2019,Pune,West,Home Office
+2020,Jaipur,North,Consumer
+2021,Delhi,North,Home Office
+2022,Pune,West,Consumer
+2023,Pune,West,Corporate
+2024,Mumbai,West,Corporate
+2025,Hyderabad,South,Corporate
+2026,Jaipur,North,Corporate
+2027,Mumbai,West,Consumer
+2028,Patna,East,Consumer
+2029,Mumbai,West,Consumer
+2030,Delhi,North,Consumer
+2031,Mumbai,West,Corporate
+2032,Bengaluru,South,Consumer
+2033,Hyderabad,South,Consumer
+2034,Pune,West,Consumer
+2035,Patna,East,Consumer
+2036,Kolkata,East,Corporate
+2037,Mumbai,West,Corporate
+2038,Hyderabad,South,Consumer
+2039,Patna,East,Consumer
+2040,Jaipur,North,Consumer
+2041,Delhi,North,Consumer
+2042,Patna,East,Corporate
+2043,Pune,West,Consumer
+2044,Pune,West,Consumer
+2045,Delhi,North,Consumer
+2046,Patna,East,Home Office
+2047,Jaipur,North,Corporate
+2048,Mumbai,West,Consumer
+2049,Kolkata,East,Consumer
+2050,Pune,West,Consumer
+2051,Bengaluru,South,Home Office
+2052,Delhi,North,Consumer
+2053,Delhi,North,Consumer
+2054,Patna,East,Home Office
+2055,Pune,West,Corporate
+2056,Delhi,North,Consumer
+2057,Pune,West,Consumer
+2058,Pune,West,Consumer
+2059,Jaipur,North,Consumer
+2060,Jaipur,North,Consumer
+2061,Patna,East,Home Office
+2062,Mumbai,West,Home Office
+2063,Bengaluru,South,Consumer
+2064,Pune,West,Corporate
+2065,Mumbai,West,Consumer
+2066,Mumbai,West,Consumer
+2067,Pune,West,Corporate
+2068,Patna,East,Consumer
+2069,Delhi,North,Consumer
+2070,Jaipur,North,Consumer
+2071,Bengaluru,South,Consumer
+2072,Pune,West,Consumer
+2073,Jaipur,North,Corporate
+2074,Delhi,North,Corporate
+2075,Pune,West,Corporate
+2076,Jaipur,North,Corporate
+2077,Jaipur,North,Consumer
+2078,Jaipur,North,Corporate
+2079,Delhi,North,Consumer
+2080,Bengaluru,South,Consumer
+2081,Kolkata,East,Home Office
+2082,Hyderabad,South,Consumer
+2083,Delhi,North,Consumer
+2084,Pune,West,Consumer
+2085,Bengaluru,South,Consumer
+2086,Pune,West,Consumer
+2087,Pune,West,Consumer
+2088,Pune,West,Home Office
+2089,Delhi,North,Consumer
+2090,Hyderabad,South,Consumer
+2091,Patna,East,Consumer
+2092,Delhi,North,Corporate
+2093,Kolkata,East,Consumer
+2094,Bengaluru,South,Consumer
+2095,Bengaluru,South,Consumer
+2096,Kolkata,East,Corporate
+2097,Patna,East,Corporate
+2098,Kolkata,East,Consumer
+2099,Kolkata,East,Corporate
+2100,Bengaluru,South,Consumer
+2101,Patna,East,Consumer
+2102,Pune,West,Consumer
+2103,Bengaluru,South,Consumer
+2104,Bengaluru,South,Consumer
+2105,Kolkata,East,Consumer
+2106,Delhi,North,Consumer
+2107,Kolkata,East,Consumer
+2108,Bengaluru,South,Consumer
+2109,Delhi,North,Corporate
+2110,Delhi,North,Corporate
+2111,Delhi,North,Consumer
+2112,Pune,West,Consumer
+2113,Patna,East,Consumer
+2114,Patna,East,Consumer
+2115,Pune,West,Consumer
+2116,Bengaluru,South,Consumer
+2117,Patna,East,Corporate
+2118,Mumbai,West,Corporate
+2119,Mumbai,West,Consumer
+2120,Pune,West,Consumer
+2121,Kolkata,East,Home Office
+2122,Patna,East,Consumer
+2123,Mumbai,West,Home Office
+2124,Mumbai,West,Consumer
+2125,Pune,West,Consumer
+2126,Delhi,North,Consumer
+2127,Delhi,North,Consumer
+2128,Pune,West,Home Office
+2129,Hyderabad,South,Consumer
+2130,Delhi,North,Home Office
+2131,Pune,West,Consumer
+2132,Patna,East,Home Office
+2133,Mumbai,West,Home Office
+2134,Jaipur,North,Consumer
+2135,Jaipur,North,Consumer
+2136,Pune,West,Corporate
+2137,Mumbai,West,Consumer
+2138,Hyderabad,South,Home Office
+2139,Mumbai,West,Consumer
+2140,Jaipur,North,Consumer
+2141,Pune,West,Consumer
+2142,Patna,East,Corporate
+2143,Patna,East,Home Office
+2144,Mumbai,West,Consumer
+2145,Delhi,North,Corporate
+2146,Jaipur,North,Home Office
+2147,Bengaluru,South,Consumer
+2148,Patna,East,Consumer
+2149,Kolkata,East,Corporate
+2150,Kolkata,East,Corporate
+2151,Delhi,North,Consumer
+2152,Delhi,North,Corporate
+2153,Kolkata,East,Consumer
+2154,Mumbai,West,Home Office
+2155,Pune,West,Home Office
+2156,Jaipur,North,Corporate
+2157,Jaipur,North,Consumer
+2158,Pune,West,Consumer
+2159,Kolkata,East,Consumer
+2160,Delhi,North,Consumer
+2161,Kolkata,East,Corporate
+2162,Bengaluru,South,Consumer
+2163,Jaipur,North,Consumer
+2164,Patna,East,Consumer
+2165,Patna,East,Consumer
+2166,Patna,East,Consumer
+2167,Delhi,North,Corporate
+2168,Kolkata,East,Corporate
+2169,Patna,East,Consumer
+2170,Patna,East,Home Office
+2171,Hyderabad,South,Home Office
+2172,Pune,West,Consumer
+2173,Patna,East,Corporate
+2174,Kolkata,East,Consumer
+2175,Bengaluru,South,Consumer
+2176,Kolkata,East,Consumer
+2177,Hyderabad,South,Consumer
+2178,Jaipur,North,Home Office
+2179,Pune,West,Home Office
+2180,Jaipur,North,Corporate
+2181,Pune,West,Consumer
+2182,Bengaluru,South,Consumer
+2183,Mumbai,West,Home Office
+2184,Pune,West,Consumer
+2185,Pune,West,Consumer
+2186,Delhi,North,Consumer
+2187,Delhi,North,Consumer
+2188,Delhi,North,Consumer
+2189,Jaipur,North,Consumer
+2190,Mumbai,West,Consumer
+2191,Delhi,North,Consumer
+2192,Jaipur,North,Consumer
+2193,Delhi,North,Consumer
+2194,Bengaluru,South,Consumer
+2195,Pune,West,Home Office
+2196,Kolkata,East,Consumer
+2197,Delhi,North,Corporate
+2198,Kolkata,East,Corporate
+2199,Mumbai,West,Consumer
+2200,Bengaluru,South,Corporate
+2201,Delhi,North,Corporate
+2202,Hyderabad,South,Consumer
+2203,Hyderabad,South,Consumer
+2204,Delhi,North,Consumer
+2205,Jaipur,North,Home Office
+2206,Kolkata,East,Corporate
+2207,Bengaluru,South,Home Office
+2208,Kolkata,East,Home Office
+2209,Bengaluru,South,Consumer
+2210,Bengaluru,South,Corporate
+2211,Pune,West,Consumer
+2212,Kolkata,East,Corporate
+2213,Mumbai,West,Consumer
+2214,Hyderabad,South,Consumer
+2215,Hyderabad,South,Corporate
+2216,Jaipur,North,Corporate
+2217,Jaipur,North,Corporate
+2218,Patna,East,Consumer
+2219,Delhi,North,Consumer
+2220,Bengaluru,South,Home Office
+2221,Patna,East,Consumer
+2222,Bengaluru,South,Consumer
+2223,Hyderabad,South,Consumer
+2224,Jaipur,North,Consumer
+2225,Jaipur,North,Consumer
+2226,Mumbai,West,Consumer
+2227,Patna,East,Corporate
+2228,Patna,East,Home Office
+2229,Delhi,North,Home Office
+2230,Patna,East,Consumer
+2231,Pune,West,Consumer
+2232,Hyderabad,South,Corporate
+2233,Patna,East,Corporate
+2234,Bengaluru,South,Consumer
+2235,Mumbai,West,Corporate
+2236,Kolkata,East,Corporate
+2237,Bengaluru,South,Corporate
+2238,Delhi,North,Corporate
+2239,Jaipur,North,Consumer
+2240,Patna,East,Consumer
+2241,Bengaluru,South,Consumer
+2242,Pune,West,Consumer
+2243,Jaipur,North,Home Office
+2244,Hyderabad,South,Corporate
+2245,Pune,West,Consumer
+2246,Kolkata,East,Corporate
+2247,Mumbai,West,Corporate
+2248,Bengaluru,South,Corporate
+2249,Bengaluru,South,Consumer
+2250,Jaipur,North,Home Office
+2251,Mumbai,West,Consumer
+2252,Mumbai,West,Consumer
+2253,Bengaluru,South,Consumer
+2254,Mumbai,West,Corporate
+2255,Delhi,North,Corporate
+2256,Pune,West,Consumer
+2257,Kolkata,East,Consumer
+2258,Pune,West,Corporate
+2259,Hyderabad,South,Corporate
+2260,Patna,East,Consumer
+2261,Hyderabad,South,Home Office
+2262,Patna,East,Corporate
+2263,Hyderabad,South,Home Office
+2264,Mumbai,West,Home Office
+2265,Hyderabad,South,Home Office
+2266,Hyderabad,South,Corporate
+2267,Pune,West,Corporate
+2268,Pune,West,Consumer
+2269,Hyderabad,South,Consumer
+2270,Patna,East,Corporate
+2271,Delhi,North,Consumer
+2272,Delhi,North,Home Office
+2273,Delhi,North,Consumer
+2274,Jaipur,North,Consumer
+2275,Bengaluru,South,Consumer
+2276,Jaipur,North,Consumer
+2277,Bengaluru,South,Consumer
+2278,Hyderabad,South,Consumer
+2279,Delhi,North,Corporate
+2280,Pune,West,Consumer
+2281,Kolkata,East,Consumer
+2282,Delhi,North,Consumer
+2283,Delhi,North,Consumer
+2284,Kolkata,East,Consumer
+2285,Pune,West,Corporate
+2286,Kolkata,East,Corporate
+2287,Patna,East,Consumer
+2288,Kolkata,East,Consumer
+2289,Patna,East,Consumer
+2290,Jaipur,North,Consumer
+2291,Jaipur,North,Home Office
+2292,Delhi,North,Consumer
+2293,Bengaluru,South,Home Office
+2294,Pune,West,Consumer
+2295,Pune,West,Consumer
+2296,Kolkata,East,Consumer
+2297,Bengaluru,South,Consumer
+2298,Jaipur,North,Home Office
+2299,Bengaluru,South,Consumer
+2300,Patna,East,Home Office
+2301,Delhi,North,Home Office
+2302,Bengaluru,South,Consumer
+2303,Mumbai,West,Consumer
+2304,Patna,East,Consumer
+2305,Patna,East,Consumer
+2306,Hyderabad,South,Corporate
+2307,Delhi,North,Consumer
+2308,Bengaluru,South,Home Office
+2309,Delhi,North,Corporate
+2310,Mumbai,West,Consumer
+2311,Delhi,North,Corporate
+2312,Hyderabad,South,Consumer
+2313,Mumbai,West,Home Office
+2314,Hyderabad,South,Consumer
+2315,Bengaluru,South,Home Office
+2316,Hyderabad,South,Corporate
+2317,Hyderabad,South,Home Office
+2318,Jaipur,North,Consumer
+2319,Kolkata,East,Corporate
+2320,Kolkata,East,Consumer
+2321,Hyderabad,South,Corporate
+2322,Hyderabad,South,Consumer
+2323,Delhi,North,Consumer
+2324,Pune,West,Consumer
+2325,Pune,West,Consumer
+2326,Kolkata,East,Consumer
+2327,Delhi,North,Corporate
+2328,Bengaluru,South,Consumer
+2329,Hyderabad,South,Corporate
+2330,Bengaluru,South,Consumer
+2331,Hyderabad,South,Corporate
+2332,Kolkata,East,Corporate
+2333,Delhi,North,Consumer
+2334,Kolkata,East,Corporate
+2335,Mumbai,West,Home Office
+2336,Mumbai,West,Corporate
+2337,Jaipur,North,Consumer
+2338,Kolkata,East,Consumer
+2339,Hyderabad,South,Corporate
+2340,Hyderabad,South,Consumer
+2341,Jaipur,North,Corporate
+2342,Jaipur,North,Consumer
+2343,Mumbai,West,Corporate
+2344,Pune,West,Consumer
+2345,Mumbai,West,Consumer
+2346,Delhi,North,Home Office
+2347,Delhi,North,Home Office
+2348,Kolkata,East,Home Office
+2349,Bengaluru,South,Home Office
+2350,Mumbai,West,Consumer
+2351,Mumbai,West,Consumer
+2352,Kolkata,East,Consumer
+2353,Pune,West,Consumer
+2354,Jaipur,North,Consumer
+2355,Delhi,North,Home Office
+2356,Delhi,North,Consumer
+2357,Jaipur,North,Consumer
+2358,Bengaluru,South,Consumer
+2359,Pune,West,Consumer
+2360,Bengaluru,South,Consumer
+2361,Pune,West,Corporate
+2362,Kolkata,East,Consumer
+2363,Patna,East,Corporate
+2364,Hyderabad,South,Home Office
+2365,Kolkata,East,Corporate
+2366,Hyderabad,South,Corporate
+2367,Delhi,North,Consumer
+2368,Bengaluru,South,Consumer
+2369,Bengaluru,South,Consumer
+2370,Bengaluru,South,Home Office
+2371,Hyderabad,South,Corporate
+2372,Kolkata,East,Consumer
+2373,Hyderabad,South,Consumer
+2374,Jaipur,North,Corporate
+2375,Pune,West,Corporate
+2376,Patna,East,Consumer
+2377,Kolkata,East,Home Office
+2378,Bengaluru,South,Corporate
+2379,Patna,East,Corporate
+2380,Pune,West,Consumer
+2381,Bengaluru,South,Consumer
+2382,Jaipur,North,Home Office
+2383,Patna,East,Consumer
+2384,Jaipur,North,Consumer
+2385,Bengaluru,South,Consumer
+2386,Patna,East,Consumer
+2387,Patna,East,Corporate
+2388,Patna,East,Consumer
+2389,Patna,East,Corporate
+2390,Kolkata,East,Consumer
+2391,Jaipur,North,Consumer
+2392,Bengaluru,South,Consumer
+2393,Mumbai,West,Corporate
+2394,Bengaluru,South,Consumer
+2395,Jaipur,North,Consumer
+2396,Pune,West,Corporate
+2397,Patna,East,Consumer
+2398,Delhi,North,Consumer
+2399,Delhi,North,Consumer
+2400,Pune,West,Home Office
+2401,Hyderabad,South,Consumer
+2402,Mumbai,West,Consumer
+2403,Pune,West,Consumer
+2404,Mumbai,West,Consumer
+2405,Jaipur,North,Consumer
+2406,Kolkata,East,Consumer
+2407,Delhi,North,Consumer
+2408,Pune,West,Consumer
+2409,Jaipur,North,Home Office
+2410,Hyderabad,South,Consumer
+2411,Mumbai,West,Consumer
+2412,Hyderabad,South,Home Office
+2413,Patna,East,Home Office
+2414,Mumbai,West,Corporate
+2415,Delhi,North,Consumer
+2416,Jaipur,North,Consumer
+2417,Mumbai,West,Consumer
+2418,Delhi,North,Consumer
+2419,Delhi,North,Consumer
+2420,Jaipur,North,Consumer
+2421,Delhi,North,Consumer
+2422,Kolkata,East,Corporate
+2423,Hyderabad,South,Consumer
+2424,Kolkata,East,Consumer
+2425,Delhi,North,Corporate
+2426,Mumbai,West,Home Office
+2427,Bengaluru,South,Consumer
+2428,Jaipur,North,Consumer
+2429,Kolkata,East,Consumer
+2430,Delhi,North,Consumer
+2431,Bengaluru,South,Corporate
+2432,Mumbai,West,Consumer
+2433,Bengaluru,South,Consumer
+2434,Delhi,North,Consumer
+2435,Jaipur,North,Consumer
+2436,Mumbai,West,Consumer
+2437,Pune,West,Consumer
+2438,Pune,West,Home Office
+2439,Kolkata,East,Corporate
+2440,Hyderabad,South,Consumer
+2441,Delhi,North,Consumer
+2442,Hyderabad,South,Corporate
+2443,Hyderabad,South,Consumer
+2444,Bengaluru,South,Consumer
+2445,Mumbai,West,Corporate
+2446,Patna,East,Consumer
+2447,Kolkata,East,Consumer
+2448,Pune,West,Consumer
+2449,Kolkata,East,Consumer
+2450,Bengaluru,South,Consumer
+2451,Kolkata,East,Home Office
+2452,Patna,East,Consumer
+2453,Hyderabad,South,Consumer
+2454,Jaipur,North,Corporate
+2455,Kolkata,East,Consumer
+2456,Jaipur,North,Consumer
+2457,Kolkata,East,Consumer
+2458,Patna,East,Corporate
+2459,Jaipur,North,Consumer
+2460,Hyderabad,South,Corporate
+2461,Delhi,North,Home Office
+2462,Bengaluru,South,Corporate
+2463,Jaipur,North,Home Office
+2464,Mumbai,West,Corporate
+2465,Jaipur,North,Home Office
+2466,Bengaluru,South,Corporate
+2467,Delhi,North,Corporate
+2468,Pune,West,Corporate
+2469,Hyderabad,South,Home Office
+2470,Bengaluru,South,Consumer
+2471,Patna,East,Corporate
+2472,Hyderabad,South,Consumer
+2473,Jaipur,North,Home Office
+2474,Bengaluru,South,Consumer
+2475,Hyderabad,South,Corporate
+2476,Jaipur,North,Corporate
+2477,Mumbai,West,Home Office
+2478,Bengaluru,South,Consumer
+2479,Hyderabad,South,Corporate
+2480,Bengaluru,South,Corporate
+2481,Pune,West,Home Office
+2482,Kolkata,East,Home Office
+2483,Bengaluru,South,Consumer
+2484,Delhi,North,Consumer
+2485,Delhi,North,Consumer
+2486,Delhi,North,Home Office
+2487,Bengaluru,South,Consumer
+2488,Hyderabad,South,Corporate
+2489,Mumbai,West,Corporate
+2490,Delhi,North,Consumer
+2491,Delhi,North,Consumer
+2492,Delhi,North,Consumer
+2493,Patna,East,Home Office
+2494,Mumbai,West,Consumer
+2495,Jaipur,North,Consumer
+2496,Bengaluru,South,Corporate
+2497,Kolkata,East,Consumer
+2498,Patna,East,Home Office
+2499,Hyderabad,South,Consumer
+2500,Patna,East,Consumer
